@@ -1,0 +1,5 @@
+{
+  "name": "Automated IT Asset Auditor",
+  "description": "Reads a CSV of hardware assets, checks a mock warranty API, and generates a professional PDF report summarizing Total Fleet Health.",
+  "requestFramePermissions": []
+}
